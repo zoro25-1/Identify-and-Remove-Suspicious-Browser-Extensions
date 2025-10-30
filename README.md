@@ -32,9 +32,4 @@ This task focuses on improving browser security by identifying and removing pote
 
 ## Repository Contents
 - `README.md` – Task summary and documentation.
-
-
-## 🔗 Submission
-Paste your GitHub repository link in the official submission form provided by Elevate Labs.
-
 ---
